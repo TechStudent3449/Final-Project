@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 10px;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+/* Image transform + filter */
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  filter: grayscale(30%);
+  transform: rotate(-3deg);
+  margin: 10px 0;
+}
+
+/* Three-column liquid layout */
+.container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.column {
+  flex: 1; /* liquid width */
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: left;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea, button {
+  margin-bottom: 8px;
+  padding: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  margin-top: 10px;
+}
